@@ -1,1 +1,1 @@
-![data base png](https://res.cloudinary.com/dstnyoxvl/image/upload/v1716832436/nike%20clone%20images/Screenshot_2024-05-27_at_1.53.43_PM_kxrelr.png)
+![Nike data base schema](https://res.cloudinary.com/dstnyoxvl/image/upload/v1716846485/nike%20clone%20images/Screenshot_2024-05-27_at_5.41.30_PM_d5puij.png)
