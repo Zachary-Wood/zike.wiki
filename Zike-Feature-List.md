@@ -32,7 +32,7 @@ Zike is a e-commerce nike clone that is made to make the connection between prod
     - Users should be able to view the results of their search.
 
 
-## Bonus: Past Orders/Reorder
+## Bonus: Past Orders
    - Users should be able to view their past orders.
    - Users should be able to reorder any of their past orders.
 
