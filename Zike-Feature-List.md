@@ -28,8 +28,8 @@ Zike is a e-commerce nike clone that is made to make the connection between prod
    - Users should be able to delete products from their favorites.
 
 ## Bonus: Search
-    - Users should be able to search for Products.
-    - Users should be able to view the results of their search.
+   - Users should be able to search for Products.
+   - Users should be able to view the results of their search.
 
 
 ## Bonus: Past Orders
