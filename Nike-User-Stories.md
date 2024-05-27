@@ -133,7 +133,7 @@
 * As a logged in user i would like there to be a heart button and when its clicked it adds that item to my favorites page
 
 ### Delete a favorite item 
-# As a logged in user that added favorite items to the favorites page i would like to be able to delete them from my favorites page
+* As a logged in user that added favorite items to the favorites page i would like to be able to delete them from my favorites page
 
 
 
