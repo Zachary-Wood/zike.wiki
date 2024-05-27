@@ -123,7 +123,7 @@
 * I would also like the subtotal to be reset to 0.00
 
 
-# Favorites (Feature 3: CRUD)
+# Favorites (Feature 4: CRUD)
 
 ### View favorite items
 * As a logged in user i would like to be able to see a list of all the products that i have favorited
